@@ -1,20 +1,70 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
+<ion-header>
+  <ion-toolbar color="primary">
     <ion-title>
-      Blank
+      Registro
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <!-- AVATAR -->
+  <div class="avatar-container">
+
+    <ion-avatar>
+      <img
+        src="https://ionicframework.com/docs/img/demos/avatar.svg"
+      />
+    </ion-avatar>
+
   </div>
+
+  <!-- FORMULARIO -->
+  <form [formGroup]="formulario">
+
+    <ion-item>
+      <ion-label position="floating">
+        Nombre
+      </ion-label>
+
+      <ion-input
+        type="text"
+        formControlName="nombre">
+      </ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">
+        Apellido
+      </ion-label>
+
+      <ion-input
+        type="text"
+        formControlName="apellido">
+      </ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">
+        Correo
+      </ion-label>
+
+      <ion-input
+        type="email"
+        formControlName="correo">
+      </ion-input>
+    </ion-item>
+
+    <!-- BOTON -->
+    <ion-button
+      expand="block"
+      [disabled]="formulario.invalid"
+      (click)="registrar()">
+
+      Registrar
+
+    </ion-button>
+
+  </form>
+
 </ion-content>

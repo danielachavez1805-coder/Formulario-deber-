@@ -1,27 +1,35 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+ion-content {
+  --background: #fffdfe;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.avatar-container {
+
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
+ion-avatar {
 
-  color: #8c8c8c;
+  width: 120px;
+  height: 120px;
 
-  margin: 0;
 }
 
-#container a {
-  text-decoration: none;
+ion-item {
+
+  margin-bottom: 15px;
+  border-radius: 10px;
+
+}
+
+ion-button {
+
+  margin-top: 20px;
+
+  --background: #5d5fdd;
+  --background-hover: #8cb9fc;
+
 }
